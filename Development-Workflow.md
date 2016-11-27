@@ -15,6 +15,16 @@ $ npm install
 $ npm run bootstrap
 ```
 
-## Package READMEs
+## Running a Rotonde Development Server
 
-Read the individual package `README.md` files for instructions on how to run the package when developing.
+To run a Rotonde development server locally, you will need to run [`rotonde-core`](https://github.com/merveilles/Rotonde/tree/master/packages/rotonde-core).
+
+```sh
+# Navigate to the `rotonde-core` package directory
+$ cd ~/path/to/Rotonde/packages/rotonde-core
+
+# Start the development server
+# npm run dev
+```
+
+You should now have a Rotonde server running on `http://localhost:3000`.
