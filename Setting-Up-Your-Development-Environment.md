@@ -54,6 +54,16 @@ You will now have a copy of the repository on your GitHub profile.
 $ git clone git@github.com:your-username/Rotonde.git
 ```
 
+### Create a new branch
+
+Once you have cloned the repository, create a new branch for your changes:
+
+```sh
+# Create a new Git branch for your changes
+# NOTE: Ideally you should use a clear and expressive name!
+$ git checkout -b my-expressive-branch-name
+```
+
 ## Submitting a Pull Request
 
 Changes to Rotonde are to be submitted via a GitHub [Pull Request](https://help.github.com/articles/about-pull-requests/).
