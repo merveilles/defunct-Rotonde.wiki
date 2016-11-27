@@ -24,7 +24,7 @@ To run a Rotonde development server locally, you will need to run [`rotonde-core
 $ cd ~/path/to/Rotonde/packages/rotonde-core
 
 # Start the development server
-# npm run dev
+$ npm run dev
 ```
 
 You should now have a Rotonde server running on [localhost:3000](http://localhost:3000).
