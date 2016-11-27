@@ -41,7 +41,7 @@ Download and install Node.js [here](https://nodejs.org/en/download/current/).
 
 ### Fork the Repository
 
-Go to the main repository page ([merveilles/Rotonde](https://github.com/merveilles/Rotonde)), and click the *Fork* button in the upper right-hand corner of the screen to fork the repository to your own GitHub profile.
+Go to the main repository page ([merveilles/Rotonde](https://github.com/merveilles/Rotonde)), and click the **Fork** button in the upper right-hand corner of the screen to fork the repository to your own GitHub profile.
 
 You will now have a copy of the repository on your GitHub profile.
 
