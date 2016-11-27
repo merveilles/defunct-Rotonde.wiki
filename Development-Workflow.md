@@ -14,3 +14,7 @@ $ npm install
 # Run the `bootstrap` script to initialize all of the Rotonde packages
 $ npm run bootstrap
 ```
+
+## Package READMEs
+
+Read the individual package `README.md` files for instructions on how to run the package when developing.
