@@ -39,7 +39,34 @@ Download and install Node.js [here](https://nodejs.org/en/download/current/).
 
 ## Getting the Source Code
 
-### Fork
+### Fork the Repository
 
+Go to the main repository page ([merveilles/Rotonde](https://github.com/merveilles/Rotonde)), and click the *Fork* button in the upper right-hand corner of the screen to for the repository to your own GitHub profile.
 
+You will now have a copy of the repository on your GitHub profile.
 
+### Clone the Repository
+
+```sh
+# Clone the repository onto your local system.
+# This will create a `Rotonde` directory in the directory you run the command.
+# NOTE: Replace "your-username" with your GitHub username.
+$ git clone git@github.com:your-username/Rotonde.git
+```
+
+## Submitting a Pull Request
+
+Changes to Rotonde are to be submitted via a GitHub [Pull Request](https://help.github.com/articles/about-pull-requests/).
+
+### Your First Pull Request
+
+Working on your first Pull Request? You can learn how from this free video series: [How to Contribute to an Open Source Project on GitHub](https://egghead.io/courses/how-to-contribute-to-an-open-source-project-on-github).
+
+### Submitting a Pull Request
+
+We will review your pull request and either merge it, request changes to it, or close it with an explanation.
+
+Before submitting a pull request, please make sure the following is done:
+
+- Fork [the repository](https://github.com/merveilles/Rotonde) and create your branch from master.
+- Ensure the code lints and the test suite passes (`npm test`).
