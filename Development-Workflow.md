@@ -27,4 +27,4 @@ $ cd ~/path/to/Rotonde/packages/rotonde-core
 # npm run dev
 ```
 
-You should now have a Rotonde server running on `http://localhost:3000`.
+You should now have a Rotonde server running on [localhost:3000](http://localhost:3000).
